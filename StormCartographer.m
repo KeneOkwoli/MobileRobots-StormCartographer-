@@ -12,7 +12,7 @@ T     = 150;        % max simulation time (s)
 t     = 0:dt:T;
 
 % Environment — open Jovian atmosphere, no hard boundaries
-START = [-10, -5,  2];   % [x, y, z] start position
+START = [-5, -5,  0.5];   % [x, y, z] start position
 GOAL  = [  8,  8,  6];   % [x, y, z] goal position
 GOAL_TOL = 0.4;           % goal tolerance radius (m)
 
